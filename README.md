@@ -4,7 +4,7 @@
 
 Desenvolvo aplicações que ajudam equipes a acompanhar prazos, priorizar alertas e organizar pedidos. Tenho interesse em vagas de tecnologia que combinem desenvolvimento, análise de indicadores e controles de TI.
 
-[Portfólio](https://portfolio-anicely.vercel.app) · [Todos os repositórios](https://github.com/anicelly?tab=repositories)
+[Todos os repositórios](https://github.com/anicelly?tab=repositories)
 
 ## Projetos em destaque
 
